@@ -10,23 +10,23 @@ Nonnegative number 0<= Y <= 2000 with two digits of precision - Pooja's initial 
 Output the account balance after the attempted transaction, given as a number with two digits of precision. If there is not enough money in the account to complete the transaction, output the current bank balance.
 
 - Example - Successful Transaction
-Input:
-30 120.00
+Input:  
+30 120.00  
 
-Output:
-89.50
-Example - Incorrect Withdrawal Amount (not multiple of 5)
-Input:
-42 120.00
+Output:  
+89.50  
+Example - Incorrect Withdrawal Amount (not multiple of 5)  
+Input:  
+42 120.00  
 
-Output:
-120.00
-Example - Insufficient Funds
-Input:
-300 120.00
+Output:  
+120.00  
+Example - Insufficient Funds  
+Input:  
+300 120.00  
 
-Output:
-120.00
+Output:  
+120.00  
 
 # 2 Enormous Input Test
 
@@ -39,15 +39,15 @@ The input begins with two positive integers n k (n, k<=107). The next n lines of
 Write a single integer to output, denoting how many integers ti are divisible by k.
 
 - Example
-Input:
-7 3
-1
-51
-966369
-7
-9
-999996
-11
+Input:  
+7 3  
+1  
+51  
+966369  
+7  
+9  
+999996  
+11  
 
-Output:
-4
+Output:  
+4  
